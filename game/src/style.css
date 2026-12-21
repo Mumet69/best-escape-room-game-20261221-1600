@@ -1,0 +1,31 @@
+/* The Drowned Hour — page shell. The room itself is painted on canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: #04141c radial-gradient(120% 90% at 50% 0%, #0b2c3a 0%, #04141c 62%, #020a10 100%);
+  color: #e8dcc0;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 14px;
+}
+#game {
+  width: min(1280px, 100%);
+  aspect-ratio: 16 / 9;
+  height: auto;
+  display: block;
+  border: 1px solid #2c5a68;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .65), 0 0 0 6px rgba(10, 38, 50, .55);
+  background: #071c28;
+  cursor: pointer;
+  touch-action: manipulation;
+  outline: none;
+}
+#game:focus-visible { box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 3px #d9a441; }
+#fallback { display: none; }
+</style>
